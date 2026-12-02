@@ -10,8 +10,8 @@ window.DATA = {
     { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/jihoon-kim-6930b7239/' },
     { label: '이메일', icon: 'mail', href: 'mailto:zh1229@naver.com', text: 'zh1229@naver.com' },
   ],
-  docs: [ // 연락처 아이콘 옆 글자 버튼. 비어 있는 href 는 안 나옴. 공개 저장소라 전화번호 등을 지운 PDF 만 올릴 것
-    { label: '이력서', href: '' },
+  docs: [ // 연락처 아이콘 옆 글자 버튼. 비어 있는 href 는 안 나옴
+    { label: '이력서', href: 'assets/docs/jihoon-kim-resume.pdf' },
     { label: '경력기술서', href: 'assets/docs/jihoon-kim-career.pdf' },
   ],
 
