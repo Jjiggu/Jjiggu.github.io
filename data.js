@@ -7,9 +7,12 @@ window.DATA = {
   line: '기술로 사용자 불편을 해결하며 보람을 느낍니다.', // 임시 문구. 성과 숫자는 바로 아래 Summary 카드에
   contact: [ // icon: main.js의 ICONS
     { label: 'GitHub', icon: 'github', href: 'https://github.com/Jjiggu' },
-    { label: 'LinkedIn', icon: 'linkedin', href: '' }, // ponytail: 주소를 받으면 채움. 비어 있으면 화면에 안 나옴
+    { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/jihoon-kim-6930b7239/' },
     { label: '이메일', icon: 'mail', href: 'mailto:zh1229@naver.com', text: 'zh1229@naver.com' },
-    { label: '전화', icon: 'phone', href: 'tel:+821020784947', text: '+82-10-2078-4947' },
+  ],
+  docs: [ // 연락처 아이콘 옆 글자 버튼. 비어 있는 href 는 안 나옴
+    { label: '이력서', href: 'assets/docs/jihoon-kim-resume.pdf' },
+    { label: '경력기술서', href: 'assets/docs/jihoon-kim-career.pdf' },
   ],
 
 
@@ -567,12 +570,12 @@ window.DATA = {
       dir: 'assets/nowait/remit/', size: [534, 1058],
       rows: [
         { tag: '1차 UT', name: '제한 시간과 하단 복사 버튼 (A안)', shots: [
-          ['asis-1', '장바구니에서 이체하기', '장바구니 화면. 24,000원 이체하기 버튼'],
-          ['asis-2', '입금자명 입력', '입금자명을 입력하는 화면'],
-          ['asis-3', '입금자명 확인', '입금자명이 맞는지 확인하라는 팝업'],
-          ['asis-4', '계좌번호 복사', '입금 계좌와 복사하기 버튼이 있는 이체 안내 화면'],
+          ['asis-1', '장바구니에서 주문하기', '장바구니 화면. 24,000원 주문하기 버튼'],
+          ['asis-2', '제한 시간과 하단 복사 버튼', '남은 시간 1분 타이머, 입금 계좌와 금액, 하단에 계좌번호 복사하기 버튼이 있는 송금 요청 화면'],
+          ['asis-3', '복사 후 버튼 잠시 비활성', '계좌번호가 복사되었다는 안내와 비활성화된 이체 완료 후 눌러주세요 버튼'],
           [null, '은행 앱을 열어 직접 이체'],
-          ['asis-5', '돌아와서 이체 완료 확인', '이체를 마쳤는지 묻는 팝업. 이체했어요, 아직 안 했어요 버튼'],
+          ['asis-4', '돌아와서 이체 완료 확인', '남은 시간 0초, 이체 완료 하셨나요 팝업. 이체했어요, 아직 안했어요 버튼'],
+          ['asis-5', '입금자명 입력', '입금자명을 입력하는 화면'],
           ['asis-6', '주문 접수', '주문이 접수되었다는 화면. 입금 확인 후 조리를 진행한다는 안내'],
         ] },
         { tag: '2차 UT', name: '간편 송금 추가 (B안)', focus: 1, shots: [
