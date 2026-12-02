@@ -118,6 +118,8 @@ main, section[id], footer[id], .cp { scroll-margin-top: var(--nav-h); } /* 고�
 .links a { display: grid; place-items: center; width: 46px; height: 46px; border: 1.5px solid var(--line); border-radius: 50%; color: var(--ink); transition: background 0.25s, color 0.25s, border-color 0.25s; }
 .links a:hover { background: var(--ink); border-color: var(--ink); color: var(--navy); }
 .links svg { width: 20px; height: 20px; }
+.links a.doc { display: inline-flex; gap: 0.4rem; width: auto; padding: 0 1.1rem 0 0.9rem; border-radius: 99px; font-size: 0.92rem; font-weight: 700; }
+.links a.doc svg { width: 17px; height: 17px; }
 
 /* ───── 섹션 제목: 번호 + 이름 (프로젝트 이름보다 작고, 구분선 역할) ───── */
 .sec-head {
@@ -264,6 +266,8 @@ main, section[id], footer[id], .cp { scroll-margin-top: var(--nav-h); } /* 고�
 .foot .links { margin: 0; }
 .foot .links a { width: 60px; height: 60px; }
 .foot .links svg { width: 24px; height: 24px; }
+.foot .links a.doc { width: auto; padding: 0 1.4rem 0 1.15rem; font-size: 1.02rem; }
+.foot .links a.doc svg { width: 20px; height: 20px; }
 .foot__base { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--mute); }
 .foot__base p { max-width: 52rem; line-height: 1.6; }
 .totop { flex: none; font-weight: 700; color: var(--ink); }

@@ -7,9 +7,12 @@ window.DATA = {
   line: '기술로 사용자 불편을 해결하며 보람을 느낍니다.', // 임시 문구. 성과 숫자는 바로 아래 Summary 카드에
   contact: [ // icon: main.js의 ICONS
     { label: 'GitHub', icon: 'github', href: 'https://github.com/Jjiggu' },
-    { label: 'LinkedIn', icon: 'linkedin', href: '' }, // ponytail: 주소를 받으면 채움. 비어 있으면 화면에 안 나옴
+    { label: 'LinkedIn', icon: 'linkedin', href: 'https://www.linkedin.com/in/jihoon-kim-6930b7239/' },
     { label: '이메일', icon: 'mail', href: 'mailto:zh1229@naver.com', text: 'zh1229@naver.com' },
-    { label: '전화', icon: 'phone', href: 'tel:+821020784947', text: '+82-10-2078-4947' },
+  ],
+  docs: [ // 연락처 아이콘 옆 글자 버튼. 비어 있는 href 는 안 나옴. 공개 저장소라 전화번호 등을 지운 PDF 만 올릴 것
+    { label: '이력서', href: '' },
+    { label: '경력기술서', href: 'assets/docs/jihoon-kim-career.pdf' },
   ],
 
 
